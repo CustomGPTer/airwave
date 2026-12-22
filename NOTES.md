@@ -1,8 +1,10 @@
-Airwave 1.3.3.
+Airwave 1.4.0
 
-- Lock-screen and notification setup. A new assistant under Settings › Playing › Lock-screen and notification setup checks that playback controls are working and shows the right steps for your phone, including Samsung's Now bar.
-- Optional automatic next-episode playback, on by default, and Browse is now the first Podcasts tab.
-- Listen and Download are now separate buttons on each episode.
-- The playback notification is more reliable when playing starts from a widget, Bluetooth or an alarm. No new permissions.
+- Next and Previous episode buttons on the podcast player, and on headphones, the notification and in the car.
+- The player shows what's up next. When your queue is empty it carries on with the same show, older to newer, or newest first if you choose that in Settings.
+- Notes and chapters: full episode notes, and chapters you can tap to play from.
+- Text on the dark themes is now light everywhere. Some titles and buttons were black and hard to read.
+- The monthly podcast list refresh works.
+- Extending the sleep timer while the sound is fading brings the volume back up, and with automatic next episode off nothing starts by itself.
 
-Installs over the earlier version and keeps everything.
+No new permissions. Installs over the earlier version and keeps everything.
