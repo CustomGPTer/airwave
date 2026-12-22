@@ -1,0 +1,44 @@
+# Rebuilds the podcast list that Airwave and Airwave TV refresh from once a month.
+# The two files go on a release called "catalogue", which the apps read. Takes one to two hours.
+name: Podcast catalogue
+on:
+  schedule:
+    - cron: "17 2 2 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["catalogue/**", ".github/workflows/catalogue.yml"]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: catalogue
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # GitHub switches timed jobs off after 60 days without a change to the repository; this keeps it on.
+      - name: Keep the monthly run switched on
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/catalogue.yml/enable" || true
+      - uses: actions/checkout@v4
+      - name: Build the list
+        run: python3 catalogue/make_catalogue.py --out "$RUNNER_TEMP/catalogue.bin" --info "$RUNNER_TEMP/catalogue-info.json" --work "$RUNNER_TEMP/work"
+      - name: Check it before it goes out
+        run: |
+          cat "$RUNNER_TEMP/catalogue-info.json"
+          python3 - <<'PY'
+          import gzip, hashlib, json, os
+          d = os.environ["RUNNER_TEMP"]
+          b = open(d + "/catalogue.bin", "rb").read()
+          info = json.load(open(d + "/catalogue-info.json"))
+          assert hashlib.sha256(b).hexdigest() == info["sha256"] and len(b) == info["bytes"]
+          assert info["podcasts"] > 30000 and info["lists"] > 80, "The list is much shorter than usual, so the last one stays"
+          json.loads(gzip.decompress(b))
+          PY
+      - name: Publish it
+        run: |
+          gh release view catalogue >/dev/null 2>&1 || gh release create catalogue --prerelease --latest=false --title "Podcast catalogue" --notes "The podcast list that Airwave and Airwave TV refresh from once a month. This is not the app: get that from the latest release."
+          gh release upload catalogue "$RUNNER_TEMP/catalogue.bin" "$RUNNER_TEMP/catalogue-info.json" --clobber

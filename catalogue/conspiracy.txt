@@ -1,0 +1,8 @@
+# Conspiracy: how that section of Airwave is filled. Apple has no such category, so each row below is built from searches.
+# One row per line:  Row name | search words, separated by commas
+# Change the rows or the words here, then rebuild the catalogue.
+Conspiracy Theories | conspiracy, conspiracy theories, conspiracies, deep state, new world order
+UFOs & Aliens | ufo, uap, aliens ufo, extraterrestrial, area 51
+Cover-ups & Secret History | cover-up, secret history, hidden history, declassified, jfk assassination
+Unexplained & Mysteries | unexplained, unsolved mysteries, strange mysteries, high strangeness
+Paranormal & Cryptids | paranormal, bigfoot, cryptids, haunted

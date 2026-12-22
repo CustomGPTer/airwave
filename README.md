@@ -22,6 +22,8 @@ Airwave plays about 1,900 UK stations, sorted by region and town, and around 50,
 ### Podcasts
 
 - **Podcasts done properly:** Follow, download, queue, speed control, separate Listen and Download buttons, the next episode played automatically if you want it, and a sleep timer that stops at the end of the episode.
+- **Next, Previous and what's up next:** Move between episodes from the player, headphones or the car. An empty queue carries on with the same show.
+- **Notes and chapters:** Read the full notes and tap a chapter to play from there.
 - **Browse built in:** Tens of thousands of English-language podcasts by category, with charts for several countries.
 - **Your own feeds:** Search, paste a feed link, or bring your list from another app as an OPML file.
 - **More like this:** Similar shows on every podcast's page, and search inside its episodes.

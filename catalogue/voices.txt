@@ -1,0 +1,55 @@
+# Independent Voices: the starter list for that section of Airwave.
+# One show per line:  Show title | a word or two from the host or maker (optional, used to pick the right show)
+# Add or remove lines here, then rebuild the catalogue. People using the app can also add and remove shows on their own phone.
+The Joe Rogan Experience | Joe Rogan
+Candace | Candace Owens
+The Tucker Carlson Show | Tucker Carlson
+Stay Free with Russell Brand | Russell Brand
+TRIGGERnometry | Triggernometry
+The Megyn Kelly Show | Megyn Kelly
+The Jordan B. Peterson Podcast | Peterson
+Modern Wisdom | Chris Williamson
+Lex Fridman Podcast | Lex Fridman
+The Diary Of A CEO with Steven Bartlett | DOAC
+PBD Podcast | PBD
+The Tim Dillon Show | Tim Dillon
+This Past Weekend w/ Theo Von | Theo Von
+The Shawn Ryan Show
+Breaking Points with Krystal and Saagar | Breaking Points
+System Update with Glenn Greenwald | Greenwald
+The Jimmy Dore Show | Jimmy Dore
+The Winston Marshall Show | Winston Marshall
+The Peter McCormack Show | Peter McCormack
+Heretics | Andrew Gold
+The Rubin Report | Rubin
+Timcast IRL | Tim
+Louder with Crowder | Crowder
+The Dan Bongino Show | Bongino
+Piers Morgan Uncensored | Piers Morgan
+Judging Freedom | Napolitano
+Redacted News | Redacted
+The Duran Podcast | Duran
+DarkHorse Podcast | Weinstein
+Making Sense with Sam Harris | Sam Harris
+Honestly with Bari Weiss | Free Press
+America This Week | Taibbi
+Conversations with Coleman | Coleman
+The Glenn Beck Program
+The Matt Walsh Show | Daily Wire
+The Michael Knowles Show | Daily Wire
+Flagrant | Flagrant
+The Saad Truth with Dr. Saad | Saad
+UnHerd with Freddie Sayers | UnHerd
+The spiked podcast | spiked
+The Brendan O'Neill Show
+New Culture Forum
+The Podcast of the Lotus Eaters | Lotus Eaters
+Dan Wootton Outspoken | Wootton
+MOATS with George Galloway | Galloway
+Neil Oliver | Neil Oliver
+Bannon`s War Room | War Room
+The Chris Hedges Report | Hedges
+Useful Idiots | Halper
+The Victor Davis Hanson Show | Hanson
+The Glenn Show | Loury
+All-In with Chamath, Jason, Sacks & Friedberg | All-In
